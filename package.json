@@ -1,0 +1,1 @@
+{"name":"ws-node","private":true,"scripts":{"start":"node server.js","test":"node test.js"},"dependencies":{"ipaddr.js":"^2.5.0","ws":"^8.23.4"}}
